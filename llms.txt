@@ -1,0 +1,24 @@
+# Harminder Singh
+
+> Harminder Singh is a full stack web developer from Mohali, Punjab, India, specializing in Shopify, WordPress, Laravel, React and Next.js. He has 12+ years of experience and has built and optimized 100+ Shopify stores, reaching PageSpeed scores of 90-95. He works remotely with clients in the USA, UK, Australia, Canada and Europe.
+
+## Services
+- Shopify store development, Shopify 2.0 custom themes, custom sections, metafields and app integrations
+- Shopify Plus development
+- WordPress, Elementor and WooCommerce development
+- Laravel web applications and API integrations
+- React and Next.js front-end development
+- Figma, Adobe XD and PSD to website conversion
+- Website speed (Core Web Vitals) and conversion rate optimization
+- Website maintenance and bug fixing
+
+## Key facts
+- Location: Mohali, near Chandigarh, Punjab, India (remote worldwide)
+- Experience: 12+ years, since 2014
+- Notable projects: Saini Vet Pharma (Next.js and Laravel), Fab Feltro, Jennifer Furniture, Cole Mateo Co, Basico (Shopify)
+- Portfolio: https://harmindersinghdev.github.io/
+- LinkedIn: https://www.linkedin.com/in/sainipabla
+
+## Contact
+- Email: harmindersingh310@gmail.com
+- WhatsApp / phone: +91 95012 64662
