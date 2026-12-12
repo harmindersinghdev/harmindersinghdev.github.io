@@ -12,7 +12,7 @@
       method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
       body:JSON.stringify({name:n,email:m,phone:f.elements.namedItem("phone").value.trim(),service:f.elements.namedItem("service").value,message:g,page:location.href,_subject:"New enquiry from your portfolio website",_template:"table",_captcha:"false"})
     }).then(function(r){return r.json().catch(function(){return{success:false,message:"Unexpected response ("+r.status+")"}})}).then(function(d){
-      if(d&&(d.success===true||d.success==="true")){f.reset();st.textContent="Thanks "+n+". Your message is sent. I'll reply soon.";st.className="status-msg ok"}
+      if(d&&(d.success===true||d.success==="true")){if(typeof window.hsTrack==="function")window.hsTrack("generate_lead");f.reset();st.textContent="Thanks "+n+". Your message is sent. I'll reply soon.";st.className="status-msg ok"}
       else{why=(d&&d.message)||"";throw new Error("fail")}
     }).catch(function(){
       var txt=encodeURIComponent("Name: "+n+"\nEmail: "+m+"\nPhone: "+f.elements.namedItem("phone").value.trim()+"\nService: "+f.elements.namedItem("service").value+"\n\n"+g);
