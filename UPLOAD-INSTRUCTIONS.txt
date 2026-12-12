@@ -1,0 +1,15 @@
+PORTFOLIO SEO UPDATE — GITHUB PAGES
+
+1. Back up or commit the current repository first.
+2. Extract this ZIP locally and copy the CONTENTS of the archive to the existing harmindersinghdev.github.io repository root (or its existing configured Pages publishing directory). Do not nest the files inside another folder. Replace index.html and merge assets/; keep unrelated existing files, including any Google HTML verification file, CNAME, and GitHub workflow.
+3. Commit and push to the branch already configured under Settings > Pages. No build or npm install required.
+4. Check the home page and the new pages; confirm mobile navigation, screenshot gallery, WhatsApp and contact form. The existing FormSubmit endpoint is preserved; test a real enquiry yourself and confirm delivery.
+5. In Search Console (existing URL-prefix property), submit sitemap.xml and inspect the homepage and priority service URLs. Request indexing if appropriate.
+6. Review titles, project details, service claims and Mohali location before publishing; the original supplied portfolio is the source. Recorded PageSpeed screenshots are not fresh measurements. Technical guide text is newly written; review before publishing.
+7. Optional llms.txt is provided for discovery experiments; it is not a Google ranking factor. No GA4 measurement ID was supplied, so no analytics tracker was invented.
+
+Local preview: python3 -m http.server 8000 from the extracted directory. Open http://localhost:8000/. External Google Fonts, thumbnail service, and FormSubmit require internet connectivity.
+
+No guaranteed rankings or indexing; this is a code package, not a live deployment.
+
+Validation: 15 pages, unique title/description/canonical, single H1, valid JSON-LD syntax, all local file and fragment references present, JS syntax checks passed, 145 original project URLs retained, nine extracted JPEGs verified. Browser runtime preview was blocked by the test environment; live rendering, external thumbnails and actual email delivery remain to be tested.

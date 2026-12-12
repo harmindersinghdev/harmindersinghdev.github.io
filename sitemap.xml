@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://harmindersinghdev.github.io/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://harmindersinghdev.github.io/</loc></url>
+  <url><loc>https://harmindersinghdev.github.io/shopify-developer.html</loc></url>
+  <url><loc>https://harmindersinghdev.github.io/wordpress-developer.html</loc></url>
+  <url><loc>https://harmindersinghdev.github.io/woocommerce-developer.html</loc></url>
+  <url><loc>https://harmindersinghdev.github.io/laravel-developer.html</loc></url>
+  <url><loc>https://harmindersinghdev.github.io/nextjs-developer.html</loc></url>
+  <url><loc>https://harmindersinghdev.github.io/php-developer.html</loc></url>
+  <url><loc>https://harmindersinghdev.github.io/elementor-developer.html</loc></url>
+  <url><loc>https://harmindersinghdev.github.io/shopify-speed-optimization.html</loc></url>
+  <url><loc>https://harmindersinghdev.github.io/figma-to-website.html</loc></url>
+  <url><loc>https://harmindersinghdev.github.io/full-stack-developer.html</loc></url>
+  <url><loc>https://harmindersinghdev.github.io/case-studies.html</loc></url>
+  <url><loc>https://harmindersinghdev.github.io/blog.html</loc></url>
+  <url><loc>https://harmindersinghdev.github.io/shopify-performance-guide.html</loc></url>
+  <url><loc>https://harmindersinghdev.github.io/wordpress-launch-checklist.html</loc></url>
 </urlset>

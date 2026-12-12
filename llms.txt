@@ -1,24 +1,20 @@
 # Harminder Singh
 
-> Harminder Singh is a full stack web developer from Mohali, Punjab, India, specializing in Shopify, WordPress, Laravel, React and Next.js. He has 12+ years of experience and has built and optimized 100+ Shopify stores, reaching PageSpeed scores of 90-95. He works remotely with clients in the USA, UK, Australia, Canada and Europe.
+> Web developer based in Mohali, India; remote development services.
 
 ## Services
-- Shopify store development, Shopify 2.0 custom themes, custom sections, metafields and app integrations
-- Shopify Plus development
-- WordPress, Elementor and WooCommerce development
-- Laravel web applications and API integrations
-- React and Next.js front-end development
-- Figma, Adobe XD and PSD to website conversion
-- Website speed (Core Web Vitals) and conversion rate optimization
-- Website maintenance and bug fixing
+- [Shopify Developer in India](https://harmindersinghdev.github.io/shopify-developer.html): Custom Shopify themes, Shopify 2.0 sections, Shopify Plus development and app integrations by Harminder Singh in Mohali, India.
+- [WordPress Developer in India](https://harmindersinghdev.github.io/wordpress-developer.html): Custom WordPress themes, business websites, editable content and responsive development by Harminder Singh, based in Mohali, India.
+- [WooCommerce Developer in India](https://harmindersinghdev.github.io/woocommerce-developer.html): WooCommerce store development, custom product layouts, checkout improvements and WordPress e-commerce integrations in India.
+- [Laravel Developer in India](https://harmindersinghdev.github.io/laravel-developer.html): Custom Laravel web applications, PHP back ends, API integrations and business features by Harminder Singh in Mohali, India.
+- [React & Next.js Developer in India](https://harmindersinghdev.github.io/nextjs-developer.html): React and Next.js front-end development, responsive interfaces and Laravel API integration by Harminder Singh, India.
+- [PHP Developer in India](https://harmindersinghdev.github.io/php-developer.html): PHP development for custom website features, application logic, API integrations and existing PHP codebases in India.
+- [Elementor Developer in India](https://harmindersinghdev.github.io/elementor-developer.html): Responsive Elementor and WordPress development, reusable layouts, landing pages and design-to-website implementation in India.
+- [Shopify Speed Optimization Expert in India](https://harmindersinghdev.github.io/shopify-speed-optimization.html): Shopify performance optimization, Core Web Vitals review, theme and asset improvements with documented PageSpeed examples.
+- [Figma to Website Developer in India](https://harmindersinghdev.github.io/figma-to-website.html): Convert Figma, Adobe XD and PSD designs into responsive Shopify, WordPress or custom front-end websites with Harminder Singh.
+- [Full Stack Developer in Mohali, India](https://harmindersinghdev.github.io/full-stack-developer.html): Full stack web developer specializing in Shopify, WordPress, Laravel, PHP, React and Next.js for businesses and agencies worldwide.
 
-## Key facts
-- Location: Mohali, near Chandigarh, Punjab, India (remote worldwide)
-- Experience: 12+ years, since 2014
-- Notable projects: Saini Vet Pharma (Next.js and Laravel), Fab Feltro, Jennifer Furniture, Cole Mateo Co, Basico (Shopify)
-- Portfolio: https://harmindersinghdev.github.io/
-- LinkedIn: https://www.linkedin.com/in/sainipabla
-
-## Contact
-- Email: harmindersingh310@gmail.com
-- WhatsApp / phone: +91 95012 64662
+## Portfolio and guides
+- [Portfolio](https://harmindersinghdev.github.io/)
+- [Case studies](https://harmindersinghdev.github.io/case-studies.html)
+- [Technical guides](https://harmindersinghdev.github.io/blog.html)
