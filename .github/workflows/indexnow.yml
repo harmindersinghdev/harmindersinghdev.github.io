@@ -1,0 +1,146 @@
+name: Automatic IndexNow Submission
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '**.html'
+      - '**/*.html'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout website
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Submit changed pages to IndexNow
+        env:
+          BEFORE: ${{ github.event.before }}
+          EVENT_NAME: ${{ github.event_name }}
+          SITE: https://harmindersinghdev.github.io
+          INDEXNOW_KEY: add47d33d73d4cb89a93aa04f772e6b6
+
+        run: |
+          python3 <<'PY'
+          import os
+          import json
+          import time
+          import re
+          import subprocess
+          import urllib.request
+          import urllib.error
+          from pathlib import Path
+          from urllib.parse import quote, urlsplit
+
+          site = os.environ["SITE"]
+          key = os.environ["INDEXNOW_KEY"]
+          before = os.environ.get("BEFORE", "")
+          key_url = f"{site}/{key}.txt"
+
+          def fetch(url):
+              request = urllib.request.Request(
+                  url,
+                  headers={"Cache-Control": "no-cache"}
+              )
+              with urllib.request.urlopen(request, timeout=15) as response:
+                  return response.read()
+
+          # Verify the public IndexNow key.
+          if fetch(key_url).decode().strip() != key:
+              raise SystemExit("IndexNow key verification failed.")
+
+          print("IndexNow key verified successfully.")
+
+          # Manual run checks configuration without resubmitting pages.
+          if os.environ["EVENT_NAME"] == "workflow_dispatch":
+              print("Configuration test successful.")
+              raise SystemExit(0)
+
+          if not before or before == "0" * 40:
+              raise SystemExit("No previous commit available.")
+
+          changed = subprocess.check_output([
+              "git", "diff", "--name-only",
+              "--no-renames", "-z", before, "HEAD"
+          ]).decode().split("\0")
+
+          pages = {}
+
+          for path in changed:
+              if not path.endswith(".html"):
+                  continue
+              if path.startswith((".", "assets/")):
+                  continue
+              if re.fullmatch(r"google[0-9a-f]+\.html", path):
+                  continue
+
+              url_path = path
+              if path == "index.html":
+                  url_path = ""
+              elif path.endswith("/index.html"):
+                  url_path = path[:-len("index.html")]
+
+              pages[f"{site}/{quote(url_path)}"] = Path(path)
+
+          if not pages:
+              print("No changed website pages to submit.")
+              raise SystemExit(0)
+
+          # Confirm updated content is live before submitting.
+          pending = dict(pages)
+
+          for attempt in range(20):
+              for url, path in list(pending.items()):
+                  try:
+                      live = fetch(f"{url}?indexnow_check={time.time_ns()}")
+                      if path.is_file() and live == path.read_bytes():
+                          del pending[url]
+                  except urllib.error.HTTPError as error:
+                      if not path.exists() and error.code in (404, 410):
+                          del pending[url]
+                  except Exception:
+                      pass
+
+              if not pending:
+                  break
+
+              print("Checking GitHub Pages deployment...")
+              time.sleep(20)
+
+          if pending:
+              raise SystemExit(
+                  "Deployment not verified: " + ", ".join(pending)
+              )
+
+          payload = {
+              "host": urlsplit(site).hostname,
+              "key": key,
+              "keyLocation": key_url,
+              "urlList": list(pages)
+          }
+
+          request = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=json.dumps(payload).encode(),
+              headers={
+                  "Content-Type": "application/json; charset=utf-8"
+              },
+              method="POST"
+          )
+
+          with urllib.request.urlopen(request, timeout=30) as response:
+              print("IndexNow HTTP status:", response.status)
+
+          for url in pages:
+              print("Submitted:", url)
+          PY
