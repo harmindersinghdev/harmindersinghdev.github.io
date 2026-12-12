@@ -1,0 +1,10 @@
+GA4 Measurement ID: G-XG0DS5SRG9
+
+1. In Google Analytics > Admin > Data streams > your web stream, switch Enhanced measurement OFF before deploying this patch. Automatic outbound tracking could collect personal details from pre-filled WhatsApp links. Manual page views, WhatsApp/email clicks and successful contact submissions are included.
+2. Upload the 15 HTML files to repository root, and upload analytics.js and contact.js to existing assets folder. Do not delete existing assets, sitemap, robots, verification HTML or other files.
+3. Do not add a separate GTM or gtag snippet.
+4. Open live site in a new tab; accept analytics in the small preferences panel. Test in GA4 Realtime. Rejecting analytics does not load Google Analytics.
+5. Admin > Events: mark generate_lead as key event when available. Click events are intent, not confirmed leads.
+6. Review privacy notice and consent requirements before production use.
+
+This patch uses the previously generated website package, not a fresh copy from GitHub.
