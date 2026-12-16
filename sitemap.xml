@@ -1,81 +1,48 @@
-<?xml version="1.0" encoding="UTF-8"?> 
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"> 
-<url>
-  <loc>http://harmindersinghdev.github.io/shopify-developer.html</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/shopify-speed-optimization.html</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/wordpress-developer.html</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/elementor-developer.html</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/woocommerce-developer.html</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/laravel-developer.html</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/php-developer.html</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/nextjs-developer.html</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/full-stack-developer.html</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/figma-to-website.html</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/case-studies.html</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/blog.html</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/tel:+919501264662</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/index.html#top</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/index.html#about</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/index.html#services</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/index.html#speed</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/index.html#experience</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/index.html#work</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/index.html#reviews</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/index.html#faq</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/index.html#contact</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/index.html</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/shopify-performance-guide.html</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/wordpress-launch-checklist.html</loc>
-</url>
-<url>
-  <loc>http://harmindersinghdev.github.io/</loc>
-</url>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://harmindersinghdev.github.io/</loc>
+  </url>
+  <url>
+    <loc>https://harmindersinghdev.github.io/shopify-developer.html</loc>
+  </url>
+  <url>
+    <loc>https://harmindersinghdev.github.io/shopify-speed-optimization.html</loc>
+  </url>
+  <url>
+    <loc>https://harmindersinghdev.github.io/wordpress-developer.html</loc>
+  </url>
+  <url>
+    <loc>https://harmindersinghdev.github.io/elementor-developer.html</loc>
+  </url>
+  <url>
+    <loc>https://harmindersinghdev.github.io/woocommerce-developer.html</loc>
+  </url>
+  <url>
+    <loc>https://harmindersinghdev.github.io/laravel-developer.html</loc>
+  </url>
+  <url>
+    <loc>https://harmindersinghdev.github.io/php-developer.html</loc>
+  </url>
+  <url>
+    <loc>https://harmindersinghdev.github.io/nextjs-developer.html</loc>
+  </url>
+  <url>
+    <loc>https://harmindersinghdev.github.io/full-stack-developer.html</loc>
+  </url>
+  <url>
+    <loc>https://harmindersinghdev.github.io/figma-to-website.html</loc>
+  </url>
+  <url>
+    <loc>https://harmindersinghdev.github.io/case-studies.html</loc>
+  </url>
+  <url>
+    <loc>https://harmindersinghdev.github.io/blog.html</loc>
+  </url>
+  <url>
+    <loc>https://harmindersinghdev.github.io/shopify-performance-guide.html</loc>
+  </url>
+  <url>
+    <loc>https://harmindersinghdev.github.io/wordpress-launch-checklist.html</loc>
+  </url>
 </urlset>
