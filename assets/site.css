@@ -344,3 +344,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .crumbs{display:flex;gap:9px;flex-wrap:wrap;align-items:center;font-size:.86rem;color:var(--muted);padding-top:22px}.crumbs a{text-underline-offset:3px}.service-visual .store .ban{min-height:145px}.service-visual .store .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.service-visual .store .item{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--bg);overflow-wrap:anywhere}.service-visual .store .item b{font-size:.92rem}.service-visual .store .item small{font-size:.78rem;color:var(--muted)}
 .footer-links{display:flex;flex-wrap:wrap;gap:10px 18px}.footer-links a{text-underline-offset:3px}.site-summary{margin:0 0 20px;color:var(--muted)}.article-copy{max-width:76ch;display:grid;gap:18px}.article-copy p,.article-copy li{color:var(--muted)}.article-copy h2{margin-top:18px}.article-copy ul{padding-left:22px;margin:0}.skip-link{position:absolute;left:16px;top:-100px;background:var(--bg);padding:10px 16px;z-index:100}.skip-link:focus{top:12px}.site .shot img:focus{filter:none}
 @media(max-width:860px){nav a.service-nav{display:inline;font-size:.85rem} .bar{gap:10px} nav{gap:12px}}@media(max-width:420px){.brand{font-size:1rem}nav a.hire{padding:8px 10px}.service-visual .store .grid{grid-template-columns:1fr}}
+
+/* Blog navigation: maintain the existing responsive header. */
+header nav .blog-nav[aria-current="page"] { color:var(--fg); font-weight:700; text-decoration:underline; text-underline-offset:5px; }
+@media (min-width:861px) and (max-width:1100px) {
+  header .bar nav { gap:12px; flex-wrap:wrap; justify-content:flex-end; }
+}
+@media (max-width:860px) {
+  header .bar nav a.blog-nav { display:inline; font-size:.85rem; }
+  header .bar { flex-wrap:wrap; }
+  header .bar nav { flex-wrap:wrap; justify-content:flex-end; }
+}
+@media (max-width:360px) {
+  header .bar nav { width:100%; justify-content:space-between; }
+  html { scroll-padding-top:115px; }
+}
+
+/* Keep the speed service accessible on compact headers. */
+header nav .speed-nav[aria-current="page"]{color:var(--fg);font-weight:700;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:860px){header .bar nav a.speed-nav{display:inline;font-size:.85rem}}
+@media(max-width:480px){header .bar nav{width:100%;justify-content:space-between}html{scroll-padding-top:120px}}
