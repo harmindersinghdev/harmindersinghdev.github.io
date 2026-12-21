@@ -18,3 +18,4 @@
 - [Portfolio](https://harmindersinghdev.github.io/)
 - [Case studies](https://harmindersinghdev.github.io/case-studies.html)
 - [Technical guides](https://harmindersinghdev.github.io/blog.html)
+- [Website Speed Optimization](https://harmindersinghdev.github.io/website-speed-optimization.html): Shopify and WordPress website performance services and documented mobile and desktop PageSpeed results.

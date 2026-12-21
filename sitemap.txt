@@ -13,3 +13,4 @@ https://harmindersinghdev.github.io/case-studies.html
 https://harmindersinghdev.github.io/blog.html
 https://harmindersinghdev.github.io/shopify-performance-guide.html
 https://harmindersinghdev.github.io/wordpress-launch-checklist.html
+https://harmindersinghdev.github.io/website-speed-optimization.html
